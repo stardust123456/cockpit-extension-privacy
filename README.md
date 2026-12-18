@@ -1,11 +1,11 @@
-# Cockpit Extension Privacy Policy
+# Cockpit record2skill Privacy Policy
 
-Last updated: December 8, 2026  
-Applies to: Cockpit Extension 0.4.13
+Last updated: December 18, 2026  
+Applies to: Cockpit record2skill 0.4.20 and earlier releases distributed as Cockpit Extension.
 
 ## Purpose and scope
 
-Cockpit Extension connects your browser to Cockpit CLI and Cockpit Desktop to help you create, review, and run browser automation workflows. It supports browser control through the Chrome DevTools Protocol and recording of webpage interactions.
+Cockpit record2skill connects your browser to Cockpit CLI and Cockpit Desktop to help you create, review, and run browser automation workflows. It supports browser control through the Chrome DevTools Protocol and recording of webpage interactions.
 
 This policy describes data handled by the browser extension. It does not describe or make guarantees about subsequent processing by companion applications, AI agents, or model providers.
 
@@ -34,15 +34,15 @@ During automation, commands from the connected client are passed to the browser,
 
 The extension uses Chrome local storage for persistent pairing and instance information, Chrome session storage for runtime state, and IndexedDB for recording sessions, events, and submission snapshots.
 
-Closing the browser does not delete all recording history. Version 0.4.13 limits its IndexedDB recording history to 15 sessions, pruning older sessions as additional sessions are saved. This limit is not a time-based deletion guarantee and does not cover downloaded files or copies delivered to other applications.
+Closing the browser does not delete all recording history. Version 0.4.20 limits its IndexedDB recording history to 15 sessions, pruning older sessions as additional sessions are saved. This limit is not a time-based deletion guarantee and does not cover downloaded files or copies delivered to other applications.
 
-You can delete saved sessions through the recording-history interface. Downloaded files must be deleted separately. Deleting an extension recording does not delete copies previously sent to Cockpit or other recipients.
+You can delete eligible sessions through the recording-history interface. Downloaded files must be deleted separately. Deleting an extension recording does not delete copies previously sent to Cockpit or other recipients.
 
 ## Communication and recipients
 
 Recording-delivery interfaces communicate with Cockpit on the same device through loopback HTTP endpoints. The CLI connection interface accepts loopback WebSocket host addresses such as 127.0.0.1 and [::1].
 
-Sending a recording delivers its contents to the local Cockpit application. Preparing a downloadable recording archive can also send recording contents to that application for packaging. Automation commands and results are exchanged with the connected local client.
+Sending a recording delivers its contents to the local Cockpit application. Sending or resending a recording from history can create a new Cockpit conversation with a separate copy of the recording. Preparing a downloadable recording archive can also send recording contents to that application for packaging. Automation commands and results are exchanged with the connected local client.
 
 Local delivery does not guarantee that subsequent processing remains on the device. Connected applications and agents may have their own external-service configurations and data practices. Before connecting a client or sending a recording, review that application's privacy information and configuration to understand any onward transfer, retention, and deletion rules. This extension policy does not promise that such downstream services retain no data or process everything locally.
 
